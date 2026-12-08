@@ -48,3 +48,36 @@ python --version
 
 
 > ℹ️ Program ini hanya memakai pustaka standar Python, jadi **tidak ada library tambahan** yang perlu diinstal.
+
+## Panduan Menjalankan
+
+Jalankan program dengan perintah:
+
+```bash
+main.py
+```
+
+### Contoh Penggunaan
+
+```text
+=== KALKULATOR SEDERHANA ===
+Pilih operasi:
+1. Penjumlahan (+)
+2. Pengurangan (-)
+3. Perkalian (*)
+4. Pembagian (/)
+5. Keluar
+
+Masukkan pilihan (1/2/3/4/5): 1
+Masukkan angka pertama: 10
+Masukkan angka kedua: 5
+Hasil: 10.0 + 5.0 = 15.0
+
+Masukkan pilihan (1/2/3/4/5): 4
+Masukkan angka pertama: 8
+Masukkan angka kedua: 0
+Hasil: 8.0 / 0.0 = Error: tidak bisa dibagi dengan nol
+
+Masukkan pilihan (1/2/3/4/5): 5
+Terima kasih telah menggunakan kalkulator!
+```
