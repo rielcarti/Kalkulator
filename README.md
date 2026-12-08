@@ -150,3 +150,11 @@ Keterangan simbol: `[ ]` = proses / input / output, `< >` = percabangan (keputus
 | `kali(a, b)` | `a`, `b` (float) | Mengembalikan hasil `a * b` |
 | `bagi(a, b)` | `a`, `b` (float) | Mengembalikan `a / b`, atau pesan error jika `b == 0` |
 | `kalkulator()` | - | Fungsi utama: menampilkan menu, menerima input, dan mengatur loop program |
+
+## Daftar Kontributor
+
+| No | Nama | NIM | Akun GitHub | Peran / Kontribusi |
+|----|------|-----|-------------|--------------------|
+| 1 | Azriel Ignacio Tandawuya | 260211060069 | [rielcarti](https://github.com/rielcarti) | Project Maintainer, Panduan Instalasi & Flowchart |
+| 2 | I Ray Richard Martin Supriadi | 260211060074 | [RayR](https://github.com/isupriadi026-collab) | Judul, Pendahuluan & Fitur Utama |
+| 3 | Abel Louis Yonatan Purba | 260211060067 | [Louis121715](https://github.com/Louis121715) | Panduan Menjalankan & Daftar Kontributor |
