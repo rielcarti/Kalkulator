@@ -81,3 +81,72 @@ Hasil: 8.0 / 0.0 = Error: tidak bisa dibagi dengan nol
 Masukkan pilihan (1/2/3/4/5): 5
 Terima kasih telah menggunakan kalkulator!
 ```
+## Dokumentasi Teknis
+
+### Flowchart Program
+
+Keterangan simbol: `[ ]` = proses / input / output, `< >` = percabangan (keputusan), `( )` = awal / akhir program.
+
+```text
+(MULAI)
+   |
+   v
+[Tampilkan menu operasi] <-----------------------------+
+   |                                                   |
+   v                                                   |
+[Input pilihan]                                        |
+   |                                                   |
+   v                                                   |
+<Pilihan = 5?> --Ya--> [Pesan terima kasih] --> (SELESAI)
+   |                                                   |
+ Tidak                                                 |
+   |                                                   |
+   v                                                   |
+<Pilihan 1 - 4?> --Tidak--> [Pilihan tidak valid] -----+
+   |                                                   |
+  Ya                                                   |
+   |                                                   |
+   v                                                   |
+[Input angka pertama & kedua]                          |
+   |                                                   |
+   v                                                   |
+<Input berupa angka?> --Tidak--> [Input tidak valid] --+
+   |                                                   |
+  Ya                                                   |
+   |                                                   |
+   v                                                   |
+<Operasi yang dipilih?>                                |
+   |                                                   |
+   |-- 1 --> [tambah: a + b] ---+                      |
+   |-- 2 --> [kurang: a - b] ---+                      |
+   |-- 3 --> [kali: a * b] -----+                      |
+   |-- 4 --> <b = 0?>           |                      |
+               |                |                      |
+               |-- Tidak --> [bagi: a / b] --+         |
+               |                |             |        |
+               |                v             v        |
+               |           [Tampilkan hasil] -------->-+
+               |                                       |
+               +-- Ya --> [Error: dibagi nol] -------->+
+```
+
+### Penjelasan Alur
+
+1. Program dimulai dan menampilkan menu operasi.
+2. Pengguna memasukkan pilihan menu (1-5).
+3. Jika memilih **5**, program menampilkan pesan penutup lalu berhenti.
+4. Jika pilihan di luar 1-4, program menampilkan pesan tidak valid dan kembali ke input pilihan.
+5. Jika pilihan valid, pengguna memasukkan dua angka. Bila input bukan angka (`ValueError`), program memberi peringatan dan kembali ke menu.
+6. Program memanggil fungsi sesuai operasi yang dipilih, lalu menampilkan hasilnya.
+7. Pada operasi pembagian, program memeriksa apakah pembagi sama dengan nol sebelum menghitung.
+8. Proses diulang sampai pengguna memilih keluar.
+
+### Daftar Fungsi
+
+| Fungsi | Parameter | Keterangan |
+|--------|-----------|------------|
+| `tambah(a, b)` | `a`, `b` (float) | Mengembalikan hasil `a + b` |
+| `kurang(a, b)` | `a`, `b` (float) | Mengembalikan hasil `a - b` |
+| `kali(a, b)` | `a`, `b` (float) | Mengembalikan hasil `a * b` |
+| `bagi(a, b)` | `a`, `b` (float) | Mengembalikan `a / b`, atau pesan error jika `b == 0` |
+| `kalkulator()` | - | Fungsi utama: menampilkan menu, menerima input, dan mengatur loop program |
