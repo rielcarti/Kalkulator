@@ -1,4 +1,4 @@
-# 🧮 Kalkulator Sederhana Python
+# Kalkulator Sederhana Python
 
 ## Pendahuluan
 
